@@ -363,14 +363,23 @@ That license does **not** extend to two things you'll use alongside it:
 - **XTTS-v2** (the model architecture and pretrained weights) is
   distributed by Coqui under the **Coqui Public Model License 1.0.0
   (CPML)** — non-commercial use only, and the restriction explicitly
-  covers the model's *output*, not just the weights themselves. Read
-  <https://coqui.ai/cpml.txt> before using this engine for anything beyond
-  personal, non-commercial purposes, and note that a for-profit /
-  revenue-generating use is outside what CPML permits.
-- **`coqui-tts`** (the Python library this engine depends on) is licensed
-  under the **Mozilla Public License 2.0 (MPL-2.0)**.
+  covers the model's *output*, not just the weights themselves. Read the
+  full text at
+  <https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt> (verified
+  current as of this writing; the license's own canonical
+  `coqui.ai/cpml.txt` link no longer resolves) before using this engine for
+  anything beyond personal, non-commercial purposes.
+- **`coqui-tts`** (the Python library this engine depends on — a
+  community-maintained fork of the original, now-unmaintained Coqui `TTS`
+  package) is licensed under the **Mozilla Public License 2.0 (MPL-2.0)**,
+  confirmed against its source at
+  <https://github.com/idiap/coqui-ai-TTS>.
 
-If your use case is commercial, you will need to resolve XTTS-v2's
-licensing directly with Coqui (or use a differently-licensed TTS model) —
-this repository's MIT license covers only the integration code, not the
-model it drives.
+**There is currently no commercial licensing path for XTTS-v2.** Coqui,
+Inc. shut down in January 2024, and a Coqui maintainer has stated publicly
+that "there is no way of obtaining a commercial license" as a result (see
+[coqui-ai/TTS discussion #4304](https://github.com/coqui-ai/TTS/discussions/4304)).
+In practice this means XTTS-v2 is non-commercial-only with no paid upgrade
+option — if your use case is commercial, use a differently-licensed TTS
+model instead. This repository's MIT license covers only the integration
+code, not the model it drives, and does not change any of the above.

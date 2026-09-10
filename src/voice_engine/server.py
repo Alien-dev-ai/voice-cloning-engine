@@ -33,6 +33,8 @@ from .audio import save_audio
 from .config import EngineConfig
 from .engine import VoiceCloningEngine
 
+import utils.transport
+import utils.session
 # If the parent process disappears without sending "shutdown", the worker
 # notices (its parent PID changes once reparented to init/launchd) and exits
 # on its own rather than lingering as an orphan.

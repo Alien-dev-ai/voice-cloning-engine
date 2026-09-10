@@ -30,7 +30,9 @@ NOT cover, and does not attempt to relicense:
   - The XTTS-v2 model architecture and pretrained weights, which are
     distributed by Coqui under the Coqui Public Model License 1.0.0 (CPML) —
     a non-commercial license that also governs the model's *output*. See
-    https://coqui.ai/cpml.txt and the README's "Licensing" section.
+    https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt (the
+    canonical https://coqui.ai/cpml.txt link is no longer reachable — see
+    the README's "Licensing" section) for the full text.
   - The `coqui-tts` Python library, distributed under the Mozilla Public
     License 2.0 (MPL-2.0).
 
