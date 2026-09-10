@@ -1,0 +1,21 @@
+# Core runtime dependencies for the voice cloning engine.
+# Versions are pinned to what this engine was built and tested against
+# (Python 3.10, macOS + Linux, CPU and MPS). Newer versions of coqui-tts /
+# torch may work but have not been verified.
+
+torch==2.2.2
+torchaudio==2.2.2
+
+# Maintained fork of Coqui TTS that still ships XTTS-v2 support (the
+# original `TTS` / `coqui-ai/TTS` package is no longer maintained). Provides
+# the Xtts model class, config loader, tokenizer, and training utilities.
+coqui-tts==0.27.5
+coqui-tts-trainer==0.3.3
+
+numpy==1.26.4
+soundfile==0.14.0
+librosa==0.11.0
+
+# Used by the dataset-preparation scripts (scripts/transcribe_dataset.py)
+# to auto-transcribe raw reference recordings. Not required for inference.
+openai-whisper==20250625

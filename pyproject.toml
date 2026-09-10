@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-cloning-engine"
+version = "0.1.0"
+description = "Local XTTS-v2 voice cloning engine for authorized reference-voice speech synthesis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Alien-dev-ai" }]
+
+dependencies = [
+    "torch==2.2.2",
+    "torchaudio==2.2.2",
+    "coqui-tts==0.27.5",
+    "coqui-tts-trainer==0.3.3",
+    "numpy==1.26.4",
+    "soundfile==0.14.0",
+    "librosa==0.11.0",
+]
+
+[project.optional-dependencies]
+dataset = ["openai-whisper==20250625"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+voice-engine = "voice_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
